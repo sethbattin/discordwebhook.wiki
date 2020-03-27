@@ -1,9 +1,10 @@
 This wiki contains detailed instructions about how to use this example.
 
-[post your first message]
-[change the doscord username of the message]
-[send a picture with the message]
+Step by step exercises:
+* [post your first message]
+* [change the discord username of the message]
+* [send a picture with the message]
 
-[set up discord]
-[set up github for the first time]
-
+Additional articles for beginners:
+* [set up discord]
+* [set up github for the first time]
