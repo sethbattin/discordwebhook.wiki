@@ -1,3 +1,7 @@
+# work in progress
+
+I'm undecided about whether this is the correct way to document the example.  TBD.
+
 This wiki contains detailed instructions about how to use this example.
 
 Step by step exercises:
